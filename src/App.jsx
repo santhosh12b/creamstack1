@@ -19,6 +19,9 @@ import PrivacyPolicyPage from './components/PrivacyPolicyPage';
 import TermsOfServicePage from './components/TermsOfServicePage';
 import CookiePolicyPage from './components/CookiePolicyPage';
 import SecurityPage from './components/SecurityPage';
+import BlogPage from './components/BlogPage';
+import BlogPostPage from './components/BlogPostPage';
+import NewsletterPage from './components/NewsletterPage';
 import DemoPage from './components/DemoPage';    
 import DemoGate from './components/DemoGate';
 import CookieBanner from './components/CookieBanner';
@@ -61,6 +64,8 @@ function App() {
     else if (page === 'omnichannel-outreach' || page === 'outreach-automation') navigate('/omnichannel-outreach');
     else if (page === 'lead-management') navigate('/lead-management');
     else if (page === 'unified-inbox') navigate('/unified-inbox');
+    else if (page === 'blog') navigate('/blog');
+    else if (page === 'newsletter' || page === 'newsletters') navigate('/newsletter');
     else {
       // If we are navigating to home or a section on the home page
       if (location.pathname !== '/') {
@@ -109,6 +114,11 @@ function App() {
           <Route path="/omnichannel-outreach" element={<OmnichannelOutreachPage onNavigate={navigateTo} />} />
           <Route path="/lead-management" element={<LeadManagementPage onNavigate={navigateTo} />} />
           <Route path="/unified-inbox" element={<UnifiedInboxPage onNavigate={navigateTo} />} />
+          <Route path="/blog" element={<BlogPage onNavigate={navigateTo} />} />
+          <Route path="/blog/:slug" element={<BlogPostPage onNavigate={navigateTo} />} />
+          <Route path="/newsletter" element={<NewsletterPage onNavigate={navigateTo} />} />
+          <Route path="/newsletter/:slug" element={<NewsletterPage onNavigate={navigateTo} />} />
+          <Route path="/newsletters" element={<Navigate to="/newsletter" replace />} />
           <Route path="/demo" element={<DemoPage />} />
         </Routes>
       </main>

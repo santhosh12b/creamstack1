@@ -113,6 +113,8 @@ const Footer = ({ currentPage = 'home', onNavigate }) => {
           <div>
             <h5 className="text-[0.95rem] m-0 mb-4 text-secondary font-bold">Quick Links</h5>
             <ul className="flex flex-col gap-2 list-none p-0 m-0">
+              <li><a href="#blog" onClick={(e) => handleNavClick(e, 'blog')} className="text-sm text-text-light hover:text-primary transition-colors flex items-center py-1">Blog</a></li>
+              <li><a href="#newsletter" onClick={(e) => handleNavClick(e, 'newsletter')} className="text-sm text-text-light hover:text-primary transition-colors flex items-center py-1">Newsletter</a></li>
               <li><a href="#about-us" onClick={(e) => handleNavClick(e, 'about-us')} className="text-sm text-text-light hover:text-primary transition-colors flex items-center py-1">About Us</a></li>
               <li><a href="#contact" onClick={(e) => handleNavClick(e, 'contact')} className="text-sm text-text-light hover:text-primary transition-colors flex items-center py-1">Contact</a></li>
               <li><a href="#pricing" onClick={(e) => handleNavClick(e, 'pricing')} className="text-sm text-text-light hover:text-primary transition-colors flex items-center py-1">Pricing</a></li>

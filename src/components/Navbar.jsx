@@ -327,6 +327,15 @@ const Navbar = ({ currentPage = 'home', onNavigate }) => {
             )}
           </div>
           <a 
+            href="#blog" 
+            onClick={(e) => handleNavClick(e, 'blog')}
+            className={`flex items-center gap-1 text-[0.95rem] font-medium transition-colors ${
+              currentPage.startsWith('blog') ? 'text-primary font-bold' : 'text-text-main hover:text-primary'
+            }`}
+          >
+            Blog
+          </a>
+          <a 
             href="#pricing" 
             onClick={(e) => handleNavClick(e, 'pricing')}
             className={`flex items-center gap-1 text-[0.95rem] font-medium transition-colors ${
@@ -535,6 +544,16 @@ const Navbar = ({ currentPage = 'home', onNavigate }) => {
                   </div>
                 )}
               </div>
+
+              <a 
+                href="#blog"
+                onClick={(e) => handleNavClick(e, 'blog')}
+                className={`px-4 py-3 min-h-[44px] flex items-center rounded-xl text-[15px] font-bold transition-colors ${
+                  currentPage.startsWith('blog') ? 'bg-primary/10 text-primary' : 'text-secondary hover:bg-slate-50'
+                }`}
+              >
+                Blog
+              </a>
 
               <a 
                 href="#pricing"
